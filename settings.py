@@ -1,0 +1,16 @@
+import pygame
+import random
+
+SCREEN_SIZE = (800, 600)
+FPS = 60
+
+OBJECT_SIZE = (50, 50)
+
+BUTTON_BG_COLOR = (30, 215, 96)
+TEXT_COLOR = (0, 0, 0)
+
+PADX, PADY = 100, 70
+BUTTON_SIZE = (200, 70)
+
+TEXT_SIZE = 40
+TEXT_PADX, TEXT_PADY = 20, 25
